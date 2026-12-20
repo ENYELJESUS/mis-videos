@@ -1,0 +1,15 @@
+N=[
+[("Este es el Titanic.","Este es el Titanic."),("El barco más grande de su época.","El barco más grande|de su época."),("Y esta es la historia de su primer y último viaje.","Y esta es la historia de|su primer y último viaje.")],
+[("Se construyó en Belfast, en Irlanda.","Se construyó en Belfast,|en Irlanda."),("Medía doscientos sesenta y nueve metros de largo, más que dos campos de fútbol.","Medía 269 metros|de largo,/más que dos campos|de fútbol.")],
+[("El diez de abril de mil novecientos doce, zarpó de Sautámpton, rumbo a Nueva York.","El 10 de abril de 1912/zarpó de Southampton,|rumbo a Nueva York."),("Hizo escala en Cherburgo, y en Cuinstáun.","Hizo escala en Cherburgo|y en Queenstown.")],
+[("Llevaba más de dos mil doscientas personas.","Llevaba más de|2.200 personas."),("Millonarios en primera clase.","Millonarios|en primera clase."),("Y cientos de emigrantes en tercera, que buscaban una vida nueva.","Y cientos de emigrantes|en tercera,/que buscaban|una vida nueva.")],
+[("El catorce de abril, la radio recibió varios avisos de hielo.","El 14 de abril, la radio|recibió varios avisos de hielo."),("Pero el barco siguió navegando, casi a toda velocidad.","Pero el barco siguió navegando,|casi a toda velocidad.")],
+[("A las once y cuarenta de la noche, los vigías vieron un iceberg, justo delante.","A las 23:40,/los vigías vieron un iceberg|justo delante."),("El barco intentó girar.","El barco intentó girar."),("Pero ya era tarde.","Pero ya era tarde.")],
+[("El hielo abrió el casco por el lado derecho.","El hielo abrió el casco|por el lado derecho."),("El Titanic podía flotar con cuatro compartimentos inundados.","El Titanic podía flotar con|4 compartimentos inundados."),("Se inundaron al menos cinco.","Se inundaron|al menos 5.")],
+[("Solo había veinte botes salvavidas, con sitio para la mitad de las personas.","Solo había|20 botes salvavidas,/con sitio para la mitad|de las personas."),("Y muchos bajaron medio vacíos.","Y muchos bajaron|medio vacíos.")],
+[("A las dos y veinte de la madrugada, partido en dos, el Titanic desapareció bajo el agua.","A las 2:20 de la madrugada,/partido en dos, el Titanic|desapareció bajo el agua."),("Murieron unas mil quinientas personas.","Murieron unas|1.500 personas.")],
+[("Al amanecer, el Carpátia rescató a unos setecientos supervivientes.","Al amanecer,|el Carpathia rescató/a unos 700|supervivientes.")],
+[("Después de la tragedia, se exigieron botes para todos los pasajeros.","Después de la tragedia, se exigieron|botes para todos los pasajeros."),("Y en mil novecientos ochenta y cinco, encontraron los restos del barco.","Y en 1985 encontraron|los restos del barco."),("A tres mil ochocientos metros de profundidad.","A 3.800 metros|de profundidad.")],
+[("Allí sigue el Titanic.","Allí sigue el Titanic."),("En silencio.","En silencio."),("En el fondo del Atlántico.","En el fondo|del Atlántico.")]]
+PRE=[.9,.5,.5,.5,.5,.5,.5,.5,.9,.6,.5,.8]; POST=[.8,.7,2.7,.5,.7,1.1,1.0,.7,2.0,1.0,1.0,3.6]
+GAP={0:.45,5:.7,8:1.6,11:.75}
