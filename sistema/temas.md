@@ -7,3 +7,5 @@
 - 2026-12-21 · El rayo más largo del mundo (829 km)
 - 2026-12-22 · Los tardígrados, el animal que sobrevivió al vacío del espacio
 - 2026-12-22 · Monte Olimpo, el volcán más grande del sistema solar (Marte)
+- 2026-12-23 · La Gran Pirámide de Guiza, el edificio más alto durante 3.800 años
+- 2026-12-23 · La Gran Mancha Roja de Júpiter, la tormenta de casi 200 años
