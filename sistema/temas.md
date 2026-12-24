@@ -9,3 +9,5 @@
 - 2026-12-22 · Monte Olimpo, el volcán más grande del sistema solar (Marte)
 - 2026-12-23 · La Gran Pirámide de Guiza, el edificio más alto durante 3.800 años
 - 2026-12-23 · La Gran Mancha Roja de Júpiter, la tormenta de casi 200 años
+- 2026-12-24 · Venus, el planeta donde un día dura más que un año
+- 2026-12-24 · La ballena azul, el animal más grande que ha existido
