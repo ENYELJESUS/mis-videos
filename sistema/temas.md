@@ -11,3 +11,5 @@
 - 2026-12-23 · La Gran Mancha Roja de Júpiter, la tormenta de casi 200 años
 - 2026-12-24 · Venus, el planeta donde un día dura más que un año
 - 2026-12-24 · La ballena azul, el animal más grande que ha existido
+- 2026-12-25 · La Luna se aleja de la Tierra 3,8 cm al año
+- 2026-12-25 · El pulpo: tres corazones, sangre azul y brazos que casi piensan
