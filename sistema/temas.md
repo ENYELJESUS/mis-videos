@@ -13,3 +13,5 @@
 - 2026-12-24 · La ballena azul, el animal más grande que ha existido
 - 2026-12-25 · La Luna se aleja de la Tierra 3,8 cm al año
 - 2026-12-25 · El pulpo: tres corazones, sangre azul y brazos que casi piensan
+- 2026-12-26 · Saturno y sus 293 lunas (el planeta con más lunas)
+- 2026-12-26 · El camarón mantis: el golpe que hace hervir el agua y sus ojos de 12 receptores
