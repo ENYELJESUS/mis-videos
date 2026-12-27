@@ -15,3 +15,5 @@
 - 2026-12-25 · El pulpo: tres corazones, sangre azul y brazos que casi piensan
 - 2026-12-26 · Saturno y sus 293 lunas (el planeta con más lunas)
 - 2026-12-26 · El camarón mantis: el golpe que hace hervir el agua y sus ojos de 12 receptores
+- 2026-12-27 · Estrellas de neutrones: un terrón pesaría como una montaña (716 vueltas por segundo)
+- 2026-12-27 · El colibrí: corazón a 1.200 latidos por minuto y vuelo hacia atrás
