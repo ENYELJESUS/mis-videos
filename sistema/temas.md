@@ -17,3 +17,5 @@
 - 2026-12-26 · El camarón mantis: el golpe que hace hervir el agua y sus ojos de 12 receptores
 - 2026-12-27 · Estrellas de neutrones: un terrón pesaría como una montaña (716 vueltas por segundo)
 - 2026-12-27 · El colibrí: corazón a 1.200 latidos por minuto y vuelo hacia atrás
+- 2026-12-28 · La medusa inmortal (Turritopsis dohrnii), que vuelve a ser pólipo
+- 2026-12-28 · La Gran Muralla China y el mito de que se ve desde la Luna
