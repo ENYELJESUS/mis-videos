@@ -19,3 +19,5 @@
 - 2026-12-27 · El colibrí: corazón a 1.200 latidos por minuto y vuelo hacia atrás
 - 2026-12-28 · La medusa inmortal (Turritopsis dohrnii), que vuelve a ser pólipo
 - 2026-12-28 · La Gran Muralla China y el mito de que se ve desde la Luna
+- 2026-12-29 · Hyperion, el árbol más alto del mundo (116 m) y su ubicación secreta
+- 2026-12-29 · Europa, la luna de Júpiter con más del doble de agua que los océanos de la Tierra
