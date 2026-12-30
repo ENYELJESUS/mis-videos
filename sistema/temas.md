@@ -21,3 +21,5 @@
 - 2026-12-28 · La Gran Muralla China y el mito de que se ve desde la Luna
 - 2026-12-29 · Hyperion, el árbol más alto del mundo (116 m) y su ubicación secreta
 - 2026-12-29 · Europa, la luna de Júpiter con más del doble de agua que los océanos de la Tierra
+- 2026-12-30 · Neptuno, el planeta descubierto con lápiz y papel (Le Verrier y Galle, 1846)
+- 2026-12-30 · El polvo del Sáhara que alimenta la selva del Amazonas (fósforo, satélite CALIPSO)
