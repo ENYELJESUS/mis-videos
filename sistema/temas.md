@@ -23,3 +23,5 @@
 - 2026-12-29 · Europa, la luna de Júpiter con más del doble de agua que los océanos de la Tierra
 - 2026-12-30 · Neptuno, el planeta descubierto con lápiz y papel (Le Verrier y Galle, 1846)
 - 2026-12-30 · El polvo del Sáhara que alimenta la selva del Amazonas (fósforo, satélite CALIPSO)
+- 2026-12-31 · Fósiles marinos en la cima del Everest (caliza de 470 millones de años, India contra Asia)
+- 2026-12-31 · El calamar colosal: el ojo más grande conocido (27 cm) y primer vídeo vivo en 2025
