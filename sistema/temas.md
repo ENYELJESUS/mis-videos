@@ -25,3 +25,5 @@
 - 2026-12-30 · El polvo del Sáhara que alimenta la selva del Amazonas (fósforo, satélite CALIPSO)
 - 2026-12-31 · Fósiles marinos en la cima del Everest (caliza de 470 millones de años, India contra Asia)
 - 2026-12-31 · El calamar colosal: el ojo más grande conocido (27 cm) y primer vídeo vivo en 2025
+- 2027-01-01 · Atardeceres azules en Marte (foto del Curiosity, sol 956, polvo fino)
+- 2027-01-01 · Salto Ángel, la cascada más alta del mundo (979 m) y la avioneta de Jimmie Angel en la cima
