@@ -27,3 +27,5 @@
 - 2026-12-31 · El calamar colosal: el ojo más grande conocido (27 cm) y primer vídeo vivo en 2025
 - 2027-01-01 · Atardeceres azules en Marte (foto del Curiosity, sol 956, polvo fino)
 - 2027-01-01 · Salto Ángel, la cascada más alta del mundo (979 m) y la avioneta de Jimmie Angel en la cima
+- 2027-01-02 · Ío, la luna con unos 400 volcanes activos (erupción récord vista por Juno en diciembre de 2024)
+- 2027-01-02 · La mariposa monarca: más de 4.800 km hasta un bosque de México donde nunca ha estado (supergeneración)
